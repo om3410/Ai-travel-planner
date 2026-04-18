@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+       "source": "/assets/:path*",
+       "destination": "/assets/:path*"
+    },
+    {
+      "source": "/((?!assets/|favicon.ico|vite.svg|leaflet.css).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
